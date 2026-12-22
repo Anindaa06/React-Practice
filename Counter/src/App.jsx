@@ -7,7 +7,20 @@ import './App.css'
 function App() {
   const [count, setCount] = useState(0)
 
-  let counter = 15
+  let [counter, setCounter] = useState(0)
+
+  // let counter = 15
+  const addValue = () => {
+    console.log("Clicked", counter)
+    counter += 1
+    setCounter(counter)
+  }
+
+  const delValue = () => {
+    console.log("Clicked", counter)
+    counter -= 1
+    setCounter(counter)
+  }
 
   return (
     <>
@@ -15,9 +28,9 @@ function App() {
       <h2>Counter : {counter}</h2>
 
       <div className='contain'>
-        <button>Add Button</button>
+        <button onClick={addValue}>Add Button</button>
         
-        <button>Decrease Button</button>
+        <button onClick={delValue}>Decrease Button</button>
       </div>
       
     </>
