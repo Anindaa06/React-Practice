@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect } from 'react'
+import { useState, useCallback, useEffect, useRef } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -9,6 +9,8 @@ function App() {
   const [numall, setNumall] = useState(false)
   const [charall, setCharall] = useState(false)
   const [pass, setPass] = useState("")
+
+  const passref = useRef(null)
 
   const passgen = useCallback(() => {
     let pass = ""
@@ -21,6 +23,11 @@ function App() {
     }
     setPass(pass)
   }, [length, numall, charall, setPass])
+
+  const copypass = useCallback(() => {
+    passref.current?.select()
+    window.navigator.clipboard.writeText(pass)
+  }, [pass])
 
   useEffect(() => {
     passgen()
@@ -36,8 +43,10 @@ function App() {
           className='outline-none w-full py-1 px-2 bg-white text-black'
           placeholder='Password'
           readOnly
+          ref={passref}
           />
-          <button className='bg-blue-500 text-white px-3 py-0.5'>
+          <button className='bg-blue-500 text-white px-3 py-0.5'
+          onClick={copypass}>
             copy
           </button>
         </div>
