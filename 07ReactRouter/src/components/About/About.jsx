@@ -7,7 +7,7 @@ export default function About() {
                 <div className="space-y-6 md:space-y-0 md:flex md:gap-6 lg:items-center lg:gap-12">
                     <div className="md:5/12 lg:w-5/12">
                         <img
-                            src="https://png.pngtree.com/png-clipart/20220424/original/pngtree-e-commerce-shopping-business-icon-png-image_7555011.png"
+                            src="https://img.magnific.com/free-vector/isometric-e-commerce-concept-style_23-2148569257.jpg?semt=ais_hybrid&w=740&q=80 "
                             alt="image"
                         />
                     </div>

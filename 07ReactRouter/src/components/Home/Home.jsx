@@ -37,7 +37,7 @@ export default function Home() {
             </aside>
 
             <div className="grid  place-items-center sm:mt-20">
-                <img className="sm:w-96 w-48" src='https://img.magnific.com/free-vector/isometric-e-commerce-concept-style_23-2148569257.jpg?semt=ais_hybrid&w=740&q=80' alt="image2" />
+                <img className="sm:w-96 w-48" src='https://png.pngtree.com/png-clipart/20220424/original/pngtree-e-commerce-shopping-business-icon-png-image_7555011.png' alt="image2" />
             </div>
 
             <h1 className="text-center text-2xl sm:text-5xl py-10 font-medium">Lorem Ipsum Yojo</h1>
