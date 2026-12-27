@@ -6,8 +6,8 @@ function App() {
 
   return (
     <div className="w-full h-screen duration-200" style={{backgroundColor: colour}}>
-      <div className='fixed bottom-6 flex flex-wrap justify-center inset-x-0 px-2 '>
-        <div className='flex flex-wrap justify-center bg-amber-50 rounded-full px-2 py-3 gap-2 shadow-2xl'>
+      <div className='fixed left-6 inset-y-0 flex flex-col justify-center '>
+        <div className='flex flex-col justify-center bg-amber-50 rounded-full px-2 py-1 gap-2 shadow-2xl h-full'>
           
           <button className='outline-none px-2 py-1 rounded-full text-white' style={{backgroundColor: 'red'}} onClick={() => setColour("red")}>Red</button>
 
