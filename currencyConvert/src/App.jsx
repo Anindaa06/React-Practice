@@ -26,7 +26,7 @@ function App() {
     setConvertedAmount(amount * currencyInfo[to])
   }
   return (
-    <div className='w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat' style={{backgroundImage: `url('https://images.pexels.com/photos/7412102/pexels-photo-7412102.jpeg')`}}>
+    <div className='w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat' style={{backgroundColor: 'lightblue'}}>
 
       <div className='w-full flex justify-center items-center'>
         <div className='w-full max-w-md mx-auto border border-none rounded-lg p-5 backdrop-blur-sm bg-white/30'>
@@ -34,7 +34,7 @@ function App() {
             e.preventDefault();
             convert()
           }}>
-            <div className='w-full mb-1'>
+            <div className='w-full mb-1'> 
               <InputBox 
               label= "From"
               amount = {amount}
