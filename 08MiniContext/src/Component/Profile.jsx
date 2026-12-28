@@ -10,7 +10,7 @@ function Profile() {
   if (!user) return <div className='py-3 text-lg'>Please Login</div>
 
   return ( 
-    <div>Welcome {user.username}</div>
+    <div className='py-3 text-lg'>Welcome {user.username}</div>
    );
 }
 
